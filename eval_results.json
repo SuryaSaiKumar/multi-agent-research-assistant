@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "question": "What is Law 1 of the 48 Laws of Power?",
+    "complexity": "simple",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 330,
+      "latency_ms": 16575,
+      "sub_questions": [
+        "What is Law 1 of the 48 Laws of Power?"
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "REFUSED",
+      "answer_len": 47,
+      "latency_ms": 1670,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "question": "What is Law 5?",
+    "complexity": "simple",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 545,
+      "latency_ms": 2814,
+      "sub_questions": [
+        "What is Law 5?"
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "SHORT",
+      "answer_len": 47,
+      "latency_ms": 1997,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "question": "What is RAG in AI?",
+    "complexity": "simple",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 2911,
+      "latency_ms": 4110,
+      "sub_questions": [
+        "What is RAG in AI?"
+      ],
+      "sources": [
+        "ai.txt"
+      ]
+    },
+    "single": {
+      "score": "GOOD",
+      "answer_len": 1353,
+      "latency_ms": 5280,
+      "sources": [
+        "ai.txt",
+        "ai.txt",
+        "ai.txt"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "question": "What is a vector database?",
+    "complexity": "simple",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 1877,
+      "latency_ms": 18241,
+      "sub_questions": [
+        "What is a vector database?"
+      ],
+      "sources": [
+        "ai.txt"
+      ]
+    },
+    "single": {
+      "score": "GOOD",
+      "answer_len": 457,
+      "latency_ms": 11161,
+      "sources": [
+        "ai.txt",
+        "ai.txt",
+        "ai.txt"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "question": "What is Law 22?",
+    "complexity": "simple",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 819,
+      "latency_ms": 15184,
+      "sub_questions": [
+        "What is Law 22?"
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "SHORT",
+      "answer_len": 89,
+      "latency_ms": 13087,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "question": "Compare Law 1 and Law 7. How do they relate?",
+    "complexity": "complex",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 2153,
+      "latency_ms": 34598,
+      "sub_questions": [
+        "What is Law 1?",
+        "What is Law 7?",
+        "How do Law 1 and Law 7 relate?"
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "REFUSED",
+      "answer_len": 47,
+      "latency_ms": 2027,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "question": "What is RAG and how does it relate to vector databases and embeddings?",
+    "complexity": "complex",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 3396,
+      "latency_ms": 15906,
+      "sub_questions": [
+        "What is Retrieval-Augmented Generation (RAG)?",
+        "How does RAG utilize vector databases?",
+        "What role do embeddings play in RAG?"
+      ],
+      "sources": [
+        "ai.txt",
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "GOOD",
+      "answer_len": 1060,
+      "latency_ms": 14287,
+      "sources": [
+        "ai.txt",
+        "ai.txt",
+        "ai.txt"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "question": "Compare Law 3 and Law 4. When would you use one over the other?",
+    "complexity": "complex",
+    "multi": {
+      "score": "SHORT",
+      "answer_len": 0,
+      "latency_ms": 19274,
+      "sub_questions": [
+        "Compare Law 3 and Law 4. When would you use one over the other?"
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "GOOD",
+      "answer_len": 388,
+      "latency_ms": 15361,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "question": "Explain the relationship between Law 12 and Law 14 with examples.",
+    "complexity": "complex",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 2895,
+      "latency_ms": 40337,
+      "sub_questions": [
+        "What are the main provisions and purpose of Law 12?",
+        "What are the main provisions and purpose of Law 14?",
+        "How do Law 12 and Law 14 interact or relate to each other, and what examples illustrate this relationship?"
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "SHORT",
+      "answer_len": 0,
+      "latency_ms": 13327,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "question": "How do Laws 1, 7, and 22 work together as a strategy?",
+    "complexity": "complex",
+    "multi": {
+      "score": "OK",
+      "answer_len": 170,
+      "latency_ms": 38548,
+      "sub_questions": [
+        "What are the core principles and intended effects of Laws 1, 7, and 22 individually?",
+        "How can these three laws be integrated to form a coherent strategic approach?",
+        "What are concrete examples or scenarios where applying Laws 1, 7, and 22 together yields a successful outcome?"
+      ],
+      "sources": [
+        "ai.txt",
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "REFUSED",
+      "answer_len": 47,
+      "latency_ms": 11528,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "question": "What is the Surrender Tactic (Law 22) and when is it appropriate?",
+    "complexity": "medium",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 2479,
+      "latency_ms": 28347,
+      "sub_questions": [
+        "What is the Surrender Tactic (Law 22)?",
+        "When is it appropriate to use the Surrender Tactic?"
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "OK",
+      "answer_len": 127,
+      "latency_ms": 13716,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "question": "What is Law 28 and give an example of bold action.",
+    "complexity": "medium",
+    "multi": {
+      "score": "OK",
+      "answer_len": 114,
+      "latency_ms": 20502,
+      "sub_questions": [
+        "What is Law 28 and give an example of bold action."
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "REFUSED",
+      "answer_len": 47,
+      "latency_ms": 8127,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "question": "Explain RAG and its limitations.",
+    "complexity": "medium",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 3507,
+      "latency_ms": 28338,
+      "sub_questions": [
+        "What is Retrieval-Augmented Generation (RAG) and how does it work?",
+        "What are the limitations of RAG?"
+      ],
+      "sources": [
+        "ai.txt",
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "REFUSED",
+      "answer_len": 47,
+      "latency_ms": 12342,
+      "sources": [
+        "ai.txt",
+        "ai.txt",
+        "ai.txt"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "question": "What is Law 17 and why is unpredictability powerful?",
+    "complexity": "medium",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 1634,
+      "latency_ms": 27444,
+      "sub_questions": [
+        "What is Law 17?",
+        "Why is unpredictability powerful?"
+      ],
+      "sources": [
+        "ai.txt",
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "GOOD",
+      "answer_len": 537,
+      "latency_ms": 12252,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "question": "What is the difference between Law 15 and Law 22?",
+    "complexity": "medium",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 1783,
+      "latency_ms": 19246,
+      "sub_questions": [
+        "What is the difference between Law 15 and Law 22?"
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "SHORT",
+      "answer_len": 0,
+      "latency_ms": 10541,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "question": "How does a vector database work and what are its use cases?",
+    "complexity": "medium",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 2838,
+      "latency_ms": 19379,
+      "sub_questions": [
+        "How does a vector database work and what are its use cases?"
+      ],
+      "sources": [
+        "ai.txt"
+      ]
+    },
+    "single": {
+      "score": "GOOD",
+      "answer_len": 958,
+      "latency_ms": 11324,
+      "sources": [
+        "ai.txt",
+        "ai.txt",
+        "ai.txt"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "question": "Compare Law 20 and Law 21. How are they different?",
+    "complexity": "complex",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 2012,
+      "latency_ms": 39571,
+      "sub_questions": [
+        "What are the main provisions of Law 20?",
+        "What are the main provisions of Law 21?",
+        "What are the differences between Law 20 and Law 21?"
+      ],
+      "sources": [
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "GOOD",
+      "answer_len": 575,
+      "latency_ms": 11761,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "question": "What is LoRA fine-tuning and how does it differ from full fine-tuning?",
+    "complexity": "medium",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 2556,
+      "latency_ms": 19185,
+      "sub_questions": [
+        "What is LoRA fine-tuning and how does it differ from full fine-tuning?"
+      ],
+      "sources": [
+        "ai.txt"
+      ]
+    },
+    "single": {
+      "score": "OK",
+      "answer_len": 758,
+      "latency_ms": 13425,
+      "sources": [
+        "ai.txt",
+        "ai.txt",
+        "ai.txt"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "question": "Explain the full RAG pipeline: indexing, retrieval, augmentation, generation. What are the failure modes at each stage?",
+    "complexity": "complex",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 3657,
+      "latency_ms": 19693,
+      "sub_questions": [
+        "Explain the full RAG pipeline: indexing, retrieval, augmentation, generation. What are the failure modes at each stage?"
+      ],
+      "sources": [
+        "ai.txt"
+      ]
+    },
+    "single": {
+      "score": "REFUSED",
+      "answer_len": 47,
+      "latency_ms": 13434,
+      "sources": [
+        "ai.txt",
+        "ai.txt",
+        "ai.txt"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "question": "How do Laws 1, 3, 4, and 17 combine into a single strategy for dealing with a difficult boss?",
+    "complexity": "complex",
+    "multi": {
+      "score": "GOOD",
+      "answer_len": 369,
+      "latency_ms": 38504,
+      "sub_questions": [
+        "What are the specific contents of Laws 1, 3, 4, and 17?",
+        "How does each of these laws individually apply to dealing with a difficult boss?",
+        "How can these four laws be integrated into a cohesive strategy for handling a difficult boss?"
+      ],
+      "sources": [
+        "ai.txt",
+        "laws.txt"
+      ]
+    },
+    "single": {
+      "score": "REFUSED",
+      "answer_len": 46,
+      "latency_ms": 14322,
+      "sources": [
+        "laws.txt",
+        "laws.txt",
+        "laws.txt"
+      ]
+    }
+  }
+]

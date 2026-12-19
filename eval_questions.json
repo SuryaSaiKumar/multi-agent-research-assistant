@@ -1,0 +1,22 @@
+[
+  {"id": 1, "question": "What is Law 1 of the 48 Laws of Power?", "complexity": "simple"},
+  {"id": 2, "question": "What is Law 5?", "complexity": "simple"},
+  {"id": 3, "question": "What is RAG in AI?", "complexity": "simple"},
+  {"id": 4, "question": "What is a vector database?", "complexity": "simple"},
+  {"id": 5, "question": "What is Law 22?", "complexity": "simple"},
+  {"id": 6, "question": "Compare Law 1 and Law 7. How do they relate?", "complexity": "complex"},
+  {"id": 7, "question": "What is RAG and how does it relate to vector databases and embeddings?", "complexity": "complex"},
+  {"id": 8, "question": "Compare Law 3 and Law 4. When would you use one over the other?", "complexity": "complex"},
+  {"id": 9, "question": "Explain the relationship between Law 12 and Law 14 with examples.", "complexity": "complex"},
+  {"id": 10, "question": "How do Laws 1, 7, and 22 work together as a strategy?", "complexity": "complex"},
+  {"id": 11, "question": "What is the Surrender Tactic (Law 22) and when is it appropriate?", "complexity": "medium"},
+  {"id": 12, "question": "What is Law 28 and give an example of bold action.", "complexity": "medium"},
+  {"id": 13, "question": "Explain RAG and its limitations.", "complexity": "medium"},
+  {"id": 14, "question": "What is Law 17 and why is unpredictability powerful?", "complexity": "medium"},
+  {"id": 15, "question": "What is the difference between Law 15 and Law 22?", "complexity": "medium"},
+  {"id": 16, "question": "How does a vector database work and what are its use cases?", "complexity": "medium"},
+  {"id": 17, "question": "Compare Law 20 and Law 21. How are they different?", "complexity": "complex"},
+  {"id": 18, "question": "What is LoRA fine-tuning and how does it differ from full fine-tuning?", "complexity": "medium"},
+  {"id": 19, "question": "Explain the full RAG pipeline: indexing, retrieval, augmentation, generation. What are the failure modes at each stage?", "complexity": "complex"},
+  {"id": 20, "question": "How do Laws 1, 3, 4, and 17 combine into a single strategy for dealing with a difficult boss?", "complexity": "complex"}
+]   
