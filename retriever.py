@@ -3,6 +3,16 @@ from chromadb.utils import embedding_functions
 from rank_bm25 import BM25Okapi
 import os, glob
 
+
+_index_cache = None
+
+def _get_index():
+    global _index_cache
+    if _index_cache is None:
+        _index_cache = build_index()
+    return _index_cache   
+
+
 CHROMA_DIR = "./chroma_db"
 KB_DIR = "./kb"
 
@@ -49,7 +59,7 @@ def build_index():
 
 def search(query: str, top_k: int = 3) -> list[dict]:
     """Hybrid search: BM25 + vector, merged."""
-    col, bm25, chunks = build_index()
+    col, bm25, chunks = _get_index()   
 
     # Vector
     vec_results = col.query(query_texts=[query], n_results=top_k)
