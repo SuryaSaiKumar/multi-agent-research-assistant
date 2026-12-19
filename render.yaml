@@ -3,9 +3,11 @@ services:
     name: multi-agent-research
     runtime: python
     plan: free
+    pythonVersion: "3.12"
     buildCommand: "pip install -r requirements.txt"
     startCommand: "uvicorn api:app --host 0.0.0.0 --port $PORT"
     healthCheckPath: /health
+    healthCheckTimeout: 120
     envVars:
       - key: GROQ_API_KEY
         sync: false   
