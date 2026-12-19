@@ -170,17 +170,19 @@ python app.py
 
 
 
-\*\*2. Push to GitHub:\*\*
 
-```powershell
 
-cd C:\\multi-agent
 
-git init
 
-git add .
 
-git commit -m "Multi-agent research assistant: LangGraph, Gradio UI, eval comparison"   
+
+> \*\*Note:\*\* Free tier sleeps after 15 min idle. First request after a
+
+> sleep may 502 (cold start). Retry after 30s. Subsequent requests: \~2–3s.   
+
+
+
+
 
 
 
