@@ -1,6 +1,7 @@
 from groq import Groq
 from retriever import search
-import os GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+import os 
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
 import json, time
 
 client = Groq(api_key=GROQ_API_KEY)
